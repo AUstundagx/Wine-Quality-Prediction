@@ -1,0 +1,4 @@
+Scenario (Kim subset),Our Test R²,Kim (2022) R²
+Price only (LightGBM),0.4044,0.41
+Text only (Ridge),0.6676,0.54
+Text + price + variety + taster + country (Ridge),0.7458,0.59

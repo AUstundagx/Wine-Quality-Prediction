@@ -1,0 +1,9 @@
+task,model,params,dev_R2,test_R2,test_MAE,test_RMSE
+points,Ridge (TF-IDF),alpha=1,0.6826,0.6865,1.369,1.734
+points,Ridge (TF-IDF + meta),alpha=3,0.7661,0.7644,1.182,1.503
+points,LinearSVR (TF-IDF + metadata),C=0.3,0.7649,0.7644,1.184,1.504
+points,LightGBM (TF-IDF5k + metadata),"n_est=959, lr=0.05, leaves=63",0.7732,0.7721,1.154,1.479
+points,MLP (SVD256 + metadata),"hidden=(256,64), alpha=0.001",0.7317,0.7265,1.263,1.62
+points,Ridge (MiniLM embeddings + metadata),alpha=1,0.6871,0.6854,1.372,1.737
+log_price,Ridge (TF-IDF + categorical features),alpha=3,0.5258,0.5309,0.33,0.435
+log_price,LightGBM (TF-IDF5k + categorical features),n_est=655,0.5539,0.5642,0.318,0.419
