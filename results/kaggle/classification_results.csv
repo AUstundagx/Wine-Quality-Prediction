@@ -2,8 +2,5 @@ task,model,params,dev_acc,test_acc,test_F1_weighted,test_F1_macro
 points_class,Multinomial NB (TF-IDF),"alpha=0.1, classes=4",0.7094,0.7057,0.6932,0.4879
 country,Multinomial NB (TF-IDF),"alpha=0.01, classes=43",0.8252,0.8289,0.818,0.2791
 variety,Multinomial NB (TF-IDF),"alpha=0.01, classes=651",0.4919,0.4939,0.4569,0.0596
-points_class,Multinomial NB (TF-IDF),"alpha=0.1, classes=4",0.7094,0.7057,0.6932,0.4879
-country,Multinomial NB (TF-IDF),"alpha=0.01, classes=43",0.8252,0.8289,0.818,0.2791
-variety,Multinomial NB (TF-IDF),"alpha=0.01, classes=651",0.4919,0.4939,0.4569,0.0596
 points_class,LinearSVC (TF-IDF),"C=0.1, classes=4",0.7306,0.7305,0.713,0.4907
 country,LinearSVC (TF-IDF),"C=1.0, classes=43",0.8528,0.8552,0.8465,0.3345
