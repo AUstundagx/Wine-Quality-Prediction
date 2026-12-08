@@ -1,0 +1,7 @@
+method,best_params,silhouette,kmeans_ARI,kmeans_NMI,cv_acc_mean,cv_acc_std,cv_macroF1
+PCA,-,0.526,0.895,0.882,0.9621,0.0519,0.9637
+Kernel PCA (rbf),{'kernelpca__gamma': 0.1},0.609,0.931,0.909,0.9569,0.0427,0.958
+Kernel PCA (poly),"{'kernelpca__degree': 2, 'kernelpca__gamma': 0.1}",0.573,0.879,0.839,0.9661,0.0453,0.9673
+Kernel PCA (cosine),-,0.57,0.867,0.848,0.9717,0.038,0.9726
+LDA,-,0.663,1.0,1.0,0.9906,0.021,0.9907
+No reduction (13 features),-,,,,0.981,0.034,0.9805

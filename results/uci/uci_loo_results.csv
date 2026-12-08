@@ -1,0 +1,6 @@
+model,LOO accuracy
+LDA,0.9888
+QDA,0.9944
+RDA-like (nested),0.9775
+1-NN (raw features),0.7697
+1-NN (standardised),0.9551

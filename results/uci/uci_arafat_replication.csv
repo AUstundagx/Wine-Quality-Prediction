@@ -1,0 +1,4 @@
+,Manual GD,scikit-learn,Arafat et al. (2025)
+single split (seed=15),0.9815,1.0,0.9259
+mean over 30 splits,0.9827,0.9877,
+std over 30 splits,0.0151,0.0161,

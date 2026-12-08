@@ -1,0 +1,10 @@
+model,test_acc,test_macroF1,wrong_predictions,best_params
+LDA,0.9722,0.9743,1,-
+RDA-like (QDA + reg_param),1.0,1.0,0,{'quadraticdiscriminantanalysis__reg_param': np.float64(0.1)}
+1-NN (raw features),0.7778,0.7741,8,-
+"k-NN (standardised, tuned)",1.0,1.0,0,"{'kneighborsclassifier__n_neighbors': 5, 'kneighborsclassifier__weights': 'distance'}"
+SVM RBF one-vs-one (tuned),1.0,1.0,0,"{'svc__C': 0.1, 'svc__gamma': 0.05}"
+SVM RBF one-vs-rest (tuned),1.0,1.0,0,"{'onevsrestclassifier__estimator__C': 0.1, 'onevsrestclassifier__estimator__gamma': 0.05}"
+LogReg OvR manual GD (L2),1.0,1.0,0,{'ovrlogisticregressiongd__l2': 0.1}
+LogReg OvR scikit-learn (L1),0.9444,0.9458,2,{'onevsrestclassifier__estimator__C': 0.05}
+Random Forest (tuned),0.9722,0.9718,1,"{'max_depth': None, 'max_features': 'sqrt'}"
